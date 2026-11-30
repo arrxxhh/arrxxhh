@@ -1,20 +1,42 @@
-# 💫 About Me:
-🔭 I’m currently working on a research project focused on stress detection and management in young professionals.<br>🌱 I’m enhancing my skills in C, Java, and Python, and delving deeper into AI/ML.<br>🤝 I’m open to collaborating on web development, AI/ML projects, and creative design work.<br>⚡ Fun fact: I have a love for cooking and public speaking, which keeps my creative and communication skills sharp.
+# Hi, I'm Arshpreet 👋
 
+Backend engineer (SDE I) on the **Xstream Play Discovery Platform** at Airtel Digital (Xtelify), building the Java services behind content discovery for **5M+ paid customers**.
+First-generation engineer · B.E. Computer Engineering, Thapar Institute (2026) · Minor in Test Automation
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.arrxxhhh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/arrxxshh1121) 
+### What I work on
+- **Live cricket scoring:** re-architected the ball-by-ball pipeline from stateful Mongo + Redis to stateless Redis, merging 2 Spring Boot services into 1
+- **Cost:** cut vendor API calls by **83%** and overage by **Rs 3.2L/yr** by moving cricket-data ingestion to a bulk fixtures API
+- **Real-time updates:** editorial changes now reach the home screen in **real time instead of up to 20 minutes**, using Redis Pub/Sub cache invalidation
+- **Personalization:** ranking for mobile, large-screen and DTH clients that adds language and genre variety instead of filtering, for **+0.5% rail CTR** on DTH
+- **Security:** moved 11 microservices from shared credentials to per-service dynamic auth with **zero downtime**, and cleared 100+ Black Duck / Coverity findings
+- **Modernization:** upgraded 7+ microservices to Java 17, and expanded the Hybrid Banner across Language, CP, Movies, TV Shows and Genre pages
+- **AI tooling:** built the retrieval pipeline for Disco Buddy, an internal RAG assistant used by a 15-person team to debug our services
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=arrxxhh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arrxxhh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Projects
+| Project | What it is | Stack |
+|---|---|---|
+| [**Micro-Orchestrator**](https://github.com/arrxxhh/Micro-Orchestrator) | C++ node agents (fork/exec, /proc metrics, POSIX sockets) managed by a Python scheduler with health checks and failover | C++17, Python, Linux |
+| [**Neuro-Concierge AI**](https://github.com/arrxxhh/walmart) | Shopping co-pilot that turns chat into an allergy profile and suggests allergen-safe substitutes. **Walmart Sparkathon 2025 finalist** (1,000+ teams) | Python, Streamlit, FastAPI, Gemini |
+| [**Mini Payments Gateway**](https://github.com/arrxxhh/payment-gateway) | Checkout, settlement, payouts and refunds with JWT auth and a React dashboard | Node.js, Express, MongoDB, React |
+| **Identify** | Facial-recognition identity verification system (capstone) | MongoDB, Redis |
+| **SafeSpace** | Early stress detection and mitigation platform. Led a multi-vertical team and owned integration; Top 10 of 100+ at Thapar's Experiential Learning Centre | Python, CNN-ELM |
+| **Fastrack** | Repair-job ticketing and inventory platform I owned end to end at Netplus Broadband | React, PHP, MySQL |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Hackathons & recognition
+- 🏆 Winner, Smart India Hackathon (Thapar internal round)
+- Odoo Hackathon 2025: led my team to the finale with a same-day end-to-end MVP
+- Walmart Sparkathon 2025: finalist
+- McKinsey Forward Program · Amazon ML Summer School 2024 · Microsoft Azure AI Engineer Associate (AI-102)
 
----
-[![](https://visitcount.itsvg.in/api?id=arrxxhh&icon=0&color=0)](https://visitcount.itsvg.in)
+### Tech
+**Languages:** Java · Python · C++ · JavaScript · SQL
+**Backend:** Spring Boot · REST · Microservices · Node.js
+**Data:** Redis · MongoDB · Elasticsearch · ScyllaDB · MySQL
+**Infra:** GKE · Docker · Jenkins · Kibana · Grafana
+**Testing:** JUnit · Selenium
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Beyond code
+Vice President, Toastmasters (21 speeches, Dynamic Leadership pathway) · Engineering & Leadership Cell, Thapar
+Researching stress detection and management in young professionals.
+
+📫 [LinkedIn](https://www.linkedin.com/in/arrxxshh1121/) · [singharshpreet02@gmail.com](mailto:singharshpreet02@gmail.com)
