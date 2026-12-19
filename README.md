@@ -1,6 +1,6 @@
 # Hi, I'm Arshpreet 👋
 
-Backend engineer on **Xstream Play** at Airtel Digital (Xtelify), a streaming platform with 5M+ paid customers.
+Backend Engineer (SDE I) on **Xstream Play Discovery** at Airtel Digital (Xtelify), a streaming platform with 5M+ paid customers. Shipped **15+ features across 8+ microservices**; converted from intern (Jan 2026) to SDE I (Jul 2026).
 First-generation engineer · B.E. Computer Engineering, Thapar Institute (2026) · Minor in Test Automation (JUnit, Selenium)
 
 ### What I work on
@@ -28,7 +28,7 @@ First-generation engineer · B.E. Computer Engineering, Thapar Institute (2026) 
 - McKinsey.org Forward Program · Amazon ML Summer School 2024 · Microsoft Azure AI Engineer Associate (AI-102)
 
 ### Tech
-Java · Spring Boot · Python · C++ · JavaScript · Redis · MongoDB · Elasticsearch · ScyllaDB · GKE · Docker · Jenkins · Kibana · Grafana · JUnit · Selenium
+Java 17 · Spring Boot · Apache Kafka · Redis · Python · C++ · JavaScript · PostgreSQL · MongoDB · Elasticsearch · ScyllaDB · GKE/Kubernetes · Docker · Jenkins CI/CD · Kibana · Grafana · SkyWalking · JUnit
 
 ### Beyond code
 Vice President, Thapar Toastmasters Club (Triple Crown Award 2024, 21 speeches) · Revived TEDxTIET · Saturnalia Executive Board
